@@ -1,25 +1,11 @@
-# Python cache and build artifacts
+﻿# Python cache and compiled files
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Virtual environments
-.venv/
-venv/
-env/
+# Logs and temporary files
+*.log
+batch.log
 
-# IDE/project files
-.idea/
-.vscode/
-
-# Ansys AEDT temporary and output files
+# Generated HFSS output
 *.aedt
-*.aedb
-*.aedtresults
-*.lock
-*.auto
-
-# OS files
-.DS_Store
-Thumbs.db
-desktop.ini

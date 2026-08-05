@@ -1,1 +1,13 @@
-pyaedt>=0.6.0
+# Dependencies for the AUTOMATIC PyAEDT version (Create matrix 16_16.py)
+# The MANUAL version (old code for 16 by 16 matrix.py) needs NO Python
+# dependencies - it runs inside ANSYS Electronics Desktop's built-in
+# IronPython interpreter via HFSS -> Tools -> Run Script.
+
+# PyAEDT - high-level Python API for ANSYS Electronics Desktop.
+# Required to run Create matrix 16_16.py automatically from a terminal.
+pyaedt>=1.0.0
+
+# Requirements for the GUI state generator script.
+# Tkinter is included with standard Python on Windows.
+numpy
+matplotlib
