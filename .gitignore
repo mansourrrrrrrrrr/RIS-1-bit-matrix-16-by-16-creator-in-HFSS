@@ -9,3 +9,6 @@ batch.log
 
 # Generated HFSS output
 *.aedt
+states.txt
+RIS_Scattering_Pattern.png
+
